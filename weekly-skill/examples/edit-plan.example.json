@@ -1,0 +1,269 @@
+{
+  "schema": "slide-plan/v1",
+  "case_id": "SELFTEST-EDIT",
+  "mode": "edit",
+  "language": "zh",
+  "audience": null,
+  "title": "Synthetic Benchmark of Method M",
+  "requested_slide_count": null,
+  "slide_count_policy": "free",
+  "template": "<selftest>\\in_edit\\editing\\starting-deck.pptx",
+  "starting_deck": "<selftest>\\in_edit\\editing\\starting-deck.pptx",
+  "drop_unreferenced": false,
+  "locked_slides": [
+    1,
+    7
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "role": "cover",
+      "edit": {
+        "source_slide": 1,
+        "action": "keep",
+        "ops": [],
+        "reason": "auto-plan baseline"
+      },
+      "_provided": [
+        "edit",
+        "role"
+      ],
+      "layout": "auto",
+      "title": "",
+      "subtitle": null,
+      "claim": null,
+      "bullets": null,
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "",
+      "evidence": [],
+      "source_anchor": "",
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "index": 2,
+      "role": "content",
+      "edit": {
+        "source_slide": 2,
+        "action": "update",
+        "ops": [
+          {
+            "op": "set_title",
+            "text": "中文修订标题，正文保持不变"
+          }
+        ],
+        "reason": "auto-plan baseline"
+      },
+      "title": "中文修订标题，正文保持不变",
+      "_provided": [
+        "edit",
+        "role",
+        "title"
+      ],
+      "layout": "auto",
+      "subtitle": null,
+      "claim": null,
+      "bullets": null,
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "",
+      "evidence": [],
+      "source_anchor": "",
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "index": 3,
+      "role": "content",
+      "edit": {
+        "source_slide": 3,
+        "action": "keep",
+        "ops": [],
+        "reason": "auto-plan baseline"
+      },
+      "_provided": [
+        "edit",
+        "role"
+      ],
+      "layout": "auto",
+      "title": "",
+      "subtitle": null,
+      "claim": null,
+      "bullets": null,
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "",
+      "evidence": [],
+      "source_anchor": "",
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "index": 4,
+      "role": "content",
+      "edit": {
+        "source_slide": 4,
+        "action": "keep",
+        "ops": [],
+        "reason": "auto-plan baseline"
+      },
+      "_provided": [
+        "edit",
+        "role"
+      ],
+      "layout": "auto",
+      "title": "",
+      "subtitle": null,
+      "claim": null,
+      "bullets": null,
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "",
+      "evidence": [],
+      "source_anchor": "",
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "index": 5,
+      "role": "content",
+      "edit": {
+        "source_slide": 5,
+        "action": "keep",
+        "ops": [],
+        "reason": "auto-plan baseline"
+      },
+      "_provided": [
+        "edit",
+        "role"
+      ],
+      "layout": "auto",
+      "title": "",
+      "subtitle": null,
+      "claim": null,
+      "bullets": null,
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "",
+      "evidence": [],
+      "source_anchor": "",
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "index": 6,
+      "role": "content",
+      "edit": {
+        "source_slide": 6,
+        "action": "keep",
+        "ops": [],
+        "reason": "auto-plan baseline"
+      },
+      "_provided": [
+        "edit",
+        "role"
+      ],
+      "layout": "auto",
+      "title": "",
+      "subtitle": null,
+      "claim": null,
+      "bullets": null,
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "",
+      "evidence": [],
+      "source_anchor": "",
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "index": 7,
+      "role": "content",
+      "edit": {
+        "source_slide": 7,
+        "action": "keep",
+        "ops": [],
+        "reason": "auto-plan baseline"
+      },
+      "_provided": [
+        "edit",
+        "role"
+      ],
+      "layout": "auto",
+      "title": "",
+      "subtitle": null,
+      "claim": null,
+      "bullets": null,
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "",
+      "evidence": [],
+      "source_anchor": "",
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    }
+  ],
+  "change_requests": [
+    {
+      "instruction_id": 1,
+      "instruction": "封面保持不变",
+      "slides": [],
+      "status": "not_applicable",
+      "how": "",
+      "note": "auto-plan only applies simple title rewrites; author a manual plan for this instruction"
+    },
+    {
+      "instruction_id": 2,
+      "instruction": "把第2页标题改为中文修订标题，正文保持不变",
+      "slides": [
+        2
+      ],
+      "status": "applied",
+      "how": "title of slide 2 replaced",
+      "note": ""
+    },
+    {
+      "instruction_id": 3,
+      "instruction": "改为中文标题并保留原文证据",
+      "slides": [
+        3
+      ],
+      "status": "not_applicable",
+      "how": "",
+      "note": "auto-plan only applies simple title rewrites; author a manual plan for this instruction"
+    }
+  ],
+  "uncertainty": [
+    "Auto-plan in edit mode only preserves the starting deck and applies simple title rewrites; free-form edit instructions need a manual plan."
+  ],
+  "subtitle": null,
+  "deck_meta": {},
+  "footer": {},
+  "number_exemptions": [],
+  "derived_numbers": [],
+  "change_records": [],
+  "preserve_unmentioned": true,
+  "_note": "Synthetic selftest plan (case SELFTEST-EDIT, edit mode, locked slides 1 and 7; sparse entries: only explicit fields plus `_provided` are applied — a title-only edit keeps the slide's body, figure and notes; paths replaced by <selftest>/)."
+}
