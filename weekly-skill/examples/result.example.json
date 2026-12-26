@@ -1,0 +1,835 @@
+{
+  "schema": "academic-slides-result/v1",
+  "generated_at": "2026-12-26T08:13:13+08:00",
+  "case_id": "SELFTEST-BUILD",
+  "status": "ok",
+  "status_reason": "All core checks passed",
+  "partial_reasons": [],
+  "editable_source": {
+    "path": "<selftest>\\out_build\\presentation.pptx",
+    "rel_path": "presentation.pptx",
+    "kind": "pptx",
+    "editable": true,
+    "sha256": "b8179b5eec057a8ecab523d4faab78736cd0a67b72aa45c470f571f99aa5dce1",
+    "bytes": 54643,
+    "slide_count": 7,
+    "slide_size_in": [
+      10.0,
+      7.5
+    ],
+    "inheritance": {
+      "reference": "template",
+      "reference_path": "<selftest>\\in_build\\target-template.pptx",
+      "reference_fingerprint": "a84fbc82f4b5017e29b35cc9fa1abc9c62d912630f7590f9f01fc0c283097ec4",
+      "final_fingerprint": "a84fbc82f4b5017e29b35cc9fa1abc9c62d912630f7590f9f01fc0c283097ec4",
+      "fingerprint_equal": true,
+      "slide_size_in": [
+        10.0,
+        7.5
+      ],
+      "theme_fonts": {
+        "major_latin": "Calibri",
+        "major_ea": "Calibri",
+        "minor_latin": "Calibri",
+        "minor_ea": "Calibri"
+      },
+      "theme_colors": {
+        "dk1": "windowText",
+        "lt1": "window",
+        "dk2": "1F497D",
+        "lt2": "EEECE1",
+        "accent1": "4F81BD",
+        "accent2": "C0504D",
+        "accent3": "9BBB59",
+        "accent4": "8064A2",
+        "accent5": "4BACC6",
+        "accent6": "F79646",
+        "hlink": "0000FF",
+        "folHlink": "800080"
+      },
+      "layouts_used": [
+        "Section Header",
+        "Title Slide",
+        "Title and Content"
+      ],
+      "soft_notes": []
+    },
+    "current_version": "v1",
+    "versions": [
+      "v1"
+    ]
+  },
+  "export_artifact": {
+    "exists": true,
+    "path": "<selftest>\\out_build\\presentation.pdf",
+    "rel_path": "presentation.pdf",
+    "kind": "pdf",
+    "sha256": "6de4cad3762116deece52ff67280e25026d66d4d2a8e3e7d77f45b897456901c",
+    "bytes": 89311,
+    "pages": 7,
+    "page_size_pt": [
+      720.0,
+      540.0
+    ],
+    "engine": "libreoffice:soffice.exe",
+    "preview_dir": "<selftest>\\out_build\\preview",
+    "previews": [
+      "<selftest>\\out_build\\preview\\slide-01.png",
+      "<selftest>\\out_build\\preview\\slide-02.png",
+      "<selftest>\\out_build\\preview\\slide-03.png",
+      "<selftest>\\out_build\\preview\\slide-04.png",
+      "<selftest>\\out_build\\preview\\slide-05.png",
+      "<selftest>\\out_build\\preview\\slide-06.png",
+      "<selftest>\\out_build\\preview\\slide-07.png"
+    ],
+    "montage": "<selftest>\\out_build\\preview\\montage.png",
+    "render_report": "render_report.json"
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "role": "cover",
+      "title": "Synthetic Benchmark of Method M",
+      "claim": "",
+      "bullets": [],
+      "figures": [],
+      "tables": [],
+      "notes_talk": "Hello everyone. Today I present \"Synthetic Benchmark of Method M\": background and research question, method, key results, then conclusions and limitations.",
+      "time_sec": null
+    },
+    {
+      "slide": 2,
+      "role": "agenda",
+      "title": "Overview",
+      "claim": "Structured as background, gap, method, results, conclusion",
+      "bullets": [
+        "Introduction",
+        "Method",
+        "Results",
+        "Robustness and cost"
+      ],
+      "figures": [],
+      "tables": [],
+      "notes_talk": "The takeaway of this slide: Structured as background, gap, method, results, conclusion. Supporting point: Introduction. Evidence: p.2, 1. Introduction, p.3, 2. Method. Next: Prior work reports 68.5% accuracy on the.",
+      "time_sec": null
+    },
+    {
+      "slide": 3,
+      "role": "background",
+      "title": "Prior work reports 68.5% accuracy on the same benchmark split.",
+      "claim": "Automated slide analysis is limited by evidence traceability.",
+      "bullets": [
+        "Our contributions are: (i) a controlled benchmark with 4 methods;",
+        "(ii) an ablation study;"
+      ],
+      "figures": [],
+      "tables": [],
+      "notes_talk": "The takeaway of this slide: Automated slide analysis is limited by evidence traceability. Supporting point: Our contributions are: (i) a controlled benchmark with 4 methods. Evidence: p.2, 1. Introduction, p.2, 1. Introduction. Next: Method M combines a retrieval stage with.",
+      "time_sec": null
+    },
+    {
+      "slide": 4,
+      "role": "method",
+      "title": "Method M combines a retrieval stage with a verification stage.",
+      "claim": "The retrieval stage uses 3 candidate windows and a window size of 512 tokens.",
+      "bullets": [
+        "The verification stage rejects 12.5% of candidates and keeps the remaining evidence for generation."
+      ],
+      "figures": [],
+      "tables": [],
+      "notes_talk": "The takeaway of this slide: The retrieval stage uses 3 candidate windows and a window size of 512 tokens. Supporting point: The verification stage rejects 12.5% of candidates and keeps the remaining evidence for g…. Evidence: p.3, 2. Method, p.3, 2. Method. Next: Accuracy of the four methods on the synth.",
+      "time_sec": null
+    },
+    {
+      "slide": 5,
+      "role": "result",
+      "title": "Accuracy of the four methods on the synthetic benchmark.",
+      "claim": "Method M achieves 91.4% accuracy, an improvement of 19.4 percentage points over the baseline (72.0%).",
+      "bullets": [
+        "Ablation: removing the verification stage lowers accuracy to 84.1%.",
+        "Runtime is 2.6 s per sample, 1.8x faster than the baseline."
+      ],
+      "figures": [
+        "FIG-S1-1"
+      ],
+      "tables": [],
+      "notes_talk": "The takeaway of this slide: Method M achieves 91.4% accuracy, an improvement of 19.4 percentage points over the baseline (72.0%). Supporting point: Ablation: removing the verification stage lowers accuracy to 84.1%. Evidence: p.5, 3.1 Robustness and cost, p.4, 3. Results. Next: Method M improves accuracy by 19.4 percen.",
+      "time_sec": null
+    },
+    {
+      "slide": 6,
+      "role": "conclusion",
+      "title": "Method M improves accuracy by 19.4 percentage…",
+      "claim": "Limitations: the benchmark is synthetic and covers a single task family;",
+      "bullets": [
+        "external validity remains to be tested."
+      ],
+      "figures": [],
+      "tables": [],
+      "notes_talk": "The takeaway of this slide: Limitations: the benchmark is synthetic and covers a single task family. Supporting point: external validity remains to be tested. Evidence: p.6, 4. Conclusion, p.6, 4. Conclusion. Next: Thank you · Discussion.",
+      "time_sec": null
+    },
+    {
+      "slide": 7,
+      "role": "closing",
+      "title": "Thank you · Discussion",
+      "claim": "",
+      "bullets": [],
+      "figures": [],
+      "tables": [],
+      "notes_talk": "That concludes the talk: Limitations: the benchmark is synthetic and covers a single task family. Questions on the method, data and scope are welcome.",
+      "time_sec": null
+    }
+  ],
+  "content_map": [
+    {
+      "slide": 1,
+      "role": "cover",
+      "title": "Synthetic Benchmark of Method M",
+      "claim": "",
+      "bullets": [],
+      "claims": [
+        {
+          "claim_id": "S01-C1",
+          "field": "title",
+          "text": "Synthetic Benchmark of Method M",
+          "evidence": [
+            "E-META-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 1.0
+        },
+        {
+          "claim_id": "S01-C2",
+          "field": "subtitle",
+          "text": "Academic report",
+          "evidence": [
+            "E-META-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 0.0
+        },
+        {
+          "claim_id": "S01-C3",
+          "field": "meta_lines[0]",
+          "text": "Selftest",
+          "evidence": [
+            "E-META-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 0.0
+        }
+      ],
+      "evidence": [
+        {
+          "id": "E-META-01",
+          "source_id": "META",
+          "locator": "META, Metadata",
+          "page": null,
+          "section": "Metadata",
+          "kind": "metadata",
+          "quote": "title: Synthetic Benchmark of Method M"
+        }
+      ],
+      "figures": [],
+      "tables": [],
+      "speaker_notes": "Hello everyone. Today I present \"Synthetic Benchmark of Method M\": background and research question, method, key results, then conclusions and limitations. —— 证据与定位 —— - E-META-01 | META, Metadata | “title: Synthetic Benchmark of Method M”",
+      "notes_talk": "Hello everyone. Today I present \"Synthetic Benchmark of Method M\": background and research question, method, key results, then conclusions and limitations.",
+      "notes_present": true,
+      "source_anchor": "title/metadata",
+      "time_sec": null,
+      "plan_ref": "plan.json#/slides/0",
+      "edit": null,
+      "evidence_status": "verified_citation"
+    },
+    {
+      "slide": 2,
+      "role": "agenda",
+      "title": "Overview",
+      "claim": "Structured as background, gap, method, results, conclusion",
+      "bullets": [
+        "Introduction",
+        "Method",
+        "Results",
+        "Robustness and cost"
+      ],
+      "claims": [
+        {
+          "claim_id": "S02-C1",
+          "field": "title",
+          "text": "Overview",
+          "evidence": [
+            "E-S1-P2-01",
+            "E-S1-P3-01",
+            "E-S1-P4-01",
+            "E-S1-P5-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 0.0
+        },
+        {
+          "claim_id": "S02-C2",
+          "field": "claim",
+          "text": "Structured as background, gap, method, results, conclusion",
+          "evidence": [
+            "E-S1-P2-01",
+            "E-S1-P3-01",
+            "E-S1-P4-01",
+            "E-S1-P5-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 0.333
+        },
+        {
+          "claim_id": "S02-C3",
+          "field": "bullets[0]",
+          "text": "Introduction",
+          "evidence": [
+            "E-S1-P2-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 1.0
+        },
+        {
+          "claim_id": "S02-C4",
+          "field": "bullets[1]",
+          "text": "Method",
+          "evidence": [
+            "E-S1-P3-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 1.0
+        },
+        {
+          "claim_id": "S02-C5",
+          "field": "bullets[2]",
+          "text": "Results",
+          "evidence": [
+            "E-S1-P4-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 1.0
+        },
+        {
+          "claim_id": "S02-C6",
+          "field": "bullets[3]",
+          "text": "Robustness and cost",
+          "evidence": [
+            "E-S1-P5-01"
+          ],
+          "cited": true,
+          "verification": "evidence_cited",
+          "lexical_overlap": 1.0
+        }
+      ],
+      "evidence": [
+        {
+          "id": "E-S1-P2-01",
+          "source_id": "S1",
+          "locator": "p.2, 1. Introduction",
+          "page": 2,
+          "section": "1. Introduction",
+          "kind": "heading",
+          "quote": "1. Introduction"
+        },
+        {
+          "id": "E-S1-P3-01",
+          "source_id": "S1",
+          "locator": "p.3, 2. Method",
+          "page": 3,
+          "section": "2. Method",
+          "kind": "heading",
+          "quote": "2. Method"
+        },
+        {
+          "id": "E-S1-P4-01",
+          "source_id": "S1",
+          "locator": "p.4, 3. Results",
+          "page": 4,
+          "section": "3. Results",
+          "kind": "heading",
+          "quote": "3. Results"
+        },
+        {
+          "id": "E-S1-P5-01",
+          "source_id": "S1",
+          "locator": "p.5, 3.1 Robustness and cost",
+          "page": 5,
+          "section": "3.1 Robustness and cost",
+          "kind": "heading",
+          "quote": "3.1 Robustness and cost"
+        }
+      ],
+      "figures": [],
+      "tables": [],
+      "speaker_notes": "The takeaway of this slide: Structured as background, gap, method, results, conclusion. Supporting point: Introduction. Evidence: p.2, 1. Introduction, p.3, 2. Method. Next: Prior work reports 68.5% accuracy on the. —— 证据与定位 —— - E-S1-P2-01 | p.2, 1. Introduction | “1. Introduction” - E-S1-P3-01 | p.3, 2. Method | “2. Method” - E-S1-P4-01 | p.4, 3. Results | “3. Results” - E-S1-P5-01 | p.5, 3.1 Robustness and cost | “3.1 Robustness and cost”",
+      "notes_talk": "The takeaway of this slide: Structured as background, gap, method, results, conclusion. Supporting point: Introduction. Evidence: p.2, 1. Introduction, p.3, 2. Method. Next: Prior work reports 68.5% accuracy on the.",
+      "notes_present": true,
+      "source_anchor": "",
+      "time_sec": null,
+      "plan_ref": "plan.json#/slides/1",
+      "edit": null,
+      "evidence_status": "verified_citation"
+    }
+  ],
+  "compliance_checks": {
+    "overall": "pass",
+    "summary": {
+      "pass": 22,
+      "warn": 0,
+      "fail": 0,
+      "skipped": 1
+    },
+    "checks": [
+      {
+        "id": "inputs_and_contract",
+        "status": "pass",
+        "detail": "mode=build (<selftest>\\in_build\\artifacts\\slide-workorder.json:mode); requested_slide_count=7 (<selftest>\\in_build\\artifacts\\slide-workorder.json:desired_slide_count); template=<selftest>\\in_build\\tar"
+      },
+      {
+        "id": "slide_count",
+        "status": "pass",
+        "detail": "policy=exact; effective_plan_count=7; deck_slides=7"
+      },
+      {
+        "id": "narrative_roles",
+        "status": "pass",
+        "detail": "role sequence present: cover → agenda → background → method → result → conclusion → closing"
+      },
+      {
+        "id": "plan_validation",
+        "status": "pass",
+        "detail": ""
+      },
+      {
+        "id": "content_map_completeness",
+        "status": "pass",
+        "detail": "content_map entries (and all planned text found on the slides): 1:cover, 2:agenda, 3:background, 4:method, 5:result, 6:conclusion, 7:closing"
+      },
+      {
+        "id": "evidence_integrity",
+        "status": "pass",
+        "detail": "17 evidence refs across 15 unique units"
+      },
+      {
+        "id": "numeric_audit",
+        "status": "pass",
+        "detail": "checked=12 matched=12 exempt=0 years_exempt=0 derived=0 unmatched=0 match_rate=1.0"
+      },
+      {
+        "id": "template_inheritance",
+        "status": "pass",
+        "detail": "inherited from <selftest>\\in_build\\target-template.pptx (template); fingerprint_equal=True"
+      },
+      {
+        "id": "footer_and_page_numbers",
+        "status": "pass",
+        "detail": "page numbers on 6 slides; footer text on 0 slides"
+      },
+      {
+        "id": "speaker_notes",
+        "status": "pass",
+        "detail": "missing/too short talk track: []; evidence blocks present on 7 slides (evidence text does not count towards the talk track)"
+      },
+      {
+        "id": "figure_policy",
+        "status": "pass",
+        "detail": "all pictures uncropped with captions"
+      },
+      {
+        "id": "table_policy",
+        "status": "pass",
+        "detail": "no tables used"
+      },
+      {
+        "id": "static_package_qa",
+        "status": "pass",
+        "detail": "no static QA issues"
+      },
+      {
+        "id": "export_pdf",
+        "status": "pass",
+        "detail": "libreoffice:soffice.exe; pages=7; page_size_match=True; render_report_matches_current_pptx=True"
+      },
+      {
+        "id": "render_text_fidelity",
+        "status": "pass",
+        "detail": "text units found in PDF: 25/25 (100.0%); missing examples: "
+      },
+      {
+        "id": "render_overflow_clipping",
+        "status": "pass",
+        "detail": "no edge overflow or blank pages detected"
+      },
+      {
+        "id": "render_fonts",
+        "status": "pass",
+        "detail": "all expected fonts present in PDF"
+      },
+      {
+        "id": "render_previews",
+        "status": "pass",
+        "detail": "renderer=pymupdf montage=True"
+      },
+      {
+        "id": "edit_scope_preservation",
+        "status": "skipped",
+        "detail": "build mode: all slides are new"
+      },
+      {
+        "id": "workorder_coverage",
+        "status": "pass",
+        "detail": "mapped=3/3; applied=3; partial=[]; not_applicable=[]"
+      },
+      {
+        "id": "visible_text_filter",
+        "status": "pass",
+        "detail": "clean"
+      },
+      {
+        "id": "version_and_change_records",
+        "status": "pass",
+        "detail": "current=v1; delivered_sha=b8179b5eec05…; snapshot_sha=b8179b5eec05…"
+      },
+      {
+        "id": "output_contract",
+        "status": "pass",
+        "detail": "fields: case_id, status, editable_source, export_artifact, content_map, compliance_checks, exceptions"
+      }
+    ]
+  },
+  "exceptions": [
+    {
+      "code": "LAYOUT_WARNING",
+      "severity": "warning",
+      "message": "Bullet text still exceeds box at 24.0pt; shorten bullets or split the slide.",
+      "effect": "Layout may be crowded on this slide.",
+      "mitigation": "Shorten text or split the slide, then rebuild.",
+      "where": "slide 5"
+    }
+  ],
+  "provenance": {
+    "skill": {
+      "name": "weekly-skill",
+      "version": "2.0.1",
+      "dir": "<skill>"
+    },
+    "generated_by": "academic-slides skill pipeline (slideskill.py)",
+    "mode": "build",
+    "language": "en",
+    "pipeline": {
+      "build": "python-pptx",
+      "export": "libreoffice:soffice.exe",
+      "pdf_inspect": "pymupdf",
+      "static_qa": "adapted academic-ppt-cn qa_pptx.py"
+    }
+  },
+  "plan": {
+    "path": "<selftest>\\out_build\\plan.json",
+    "slide_roles": [
+      "cover",
+      "agenda",
+      "background",
+      "method",
+      "result",
+      "conclusion",
+      "closing"
+    ],
+    "requested_slide_count": 7,
+    "delivered_slide_count": 7,
+    "slide_count_policy": "exact",
+    "slide_count_matches_workorder": true,
+    "change_requests": [
+      {
+        "instruction_id": 1,
+        "instruction": "Cover with title and venue line",
+        "slides": [
+          1
+        ],
+        "status": "applied",
+        "how": "auto-plan routed this instruction to slide(s) 1",
+        "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+      },
+      {
+        "instruction_id": 2,
+        "instruction": "Method overview with the two stages",
+        "slides": [
+          4
+        ],
+        "status": "applied",
+        "how": "auto-plan routed this instruction to slide(s) 4",
+        "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+      },
+      {
+        "instruction_id": 3,
+        "instruction": "Results slide shows the main accuracy numbers",
+        "slides": [
+          5
+        ],
+        "status": "applied",
+        "how": "auto-plan routed this instruction to slide(s) 5",
+        "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+      }
+    ]
+  },
+  "claim_source_map": {
+    "path": "<selftest>\\out_build\\claim_source_map.json",
+    "entries": 26,
+    "with_evidence": 26,
+    "cited": 26,
+    "cited_low_overlap": 0,
+    "untouched_not_reverified": 0,
+    "note": "cited = evidence id attached + supporting quote sentence; semantic entailment is not checked, see lexical_overlap and human_review.low_overlap_claims."
+  },
+  "change_records": {
+    "path": "<selftest>\\out_build\\change_records.json",
+    "rounds": 1,
+    "current_round": {
+      "round": 1,
+      "version": "v1",
+      "timestamp": "2026-12-26T08:13:04+08:00",
+      "action": "build",
+      "trigger": "initial",
+      "reason": "selftest build",
+      "instructions": [
+        {
+          "instruction_id": 1,
+          "instruction": "Cover with title and venue line",
+          "slides": [
+            1
+          ],
+          "status": "applied",
+          "how": "auto-plan routed this instruction to slide(s) 1",
+          "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+        },
+        {
+          "instruction_id": 2,
+          "instruction": "Method overview with the two stages",
+          "slides": [
+            4
+          ],
+          "status": "applied",
+          "how": "auto-plan routed this instruction to slide(s) 4",
+          "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+        },
+        {
+          "instruction_id": 3,
+          "instruction": "Results slide shows the main accuracy numbers",
+          "slides": [
+            5
+          ],
+          "status": "applied",
+          "how": "auto-plan routed this instruction to slide(s) 5",
+          "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+        }
+      ],
+      "what_changed": [
+        {
+          "slide": 1,
+          "role": "cover",
+          "source_slide": null,
+          "fields": [
+            "subtitle",
+            "speaker_notes"
+          ],
+          "autofit": [],
+          "warnings": []
+        },
+        {
+          "slide": 2,
+          "role": "agenda",
+          "source_slide": null,
+          "fields": [
+            "claim",
+            "bullets",
+            "page_number",
+            "speaker_notes"
+          ],
+          "autofit": [],
+          "warnings": []
+        },
+        {
+          "slide": 3,
+          "role": "background",
+          "source_slide": null,
+          "fields": [
+            "claim",
+            "bullets",
+            "page_number",
+            "speaker_notes"
+          ],
+          "autofit": [],
+          "warnings": []
+        },
+        {
+          "slide": 4,
+          "role": "method",
+          "source_slide": null,
+          "fields": [
+            "claim",
+            "bullets",
+            "page_number",
+            "speaker_notes"
+          ],
+          "autofit": [],
+          "warnings": []
+        },
+        {
+          "slide": 5,
+          "role": "result",
+          "source_slide": null,
+          "fields": [
+            "claim",
+            "bullets",
+            "figure",
+            "page_number",
+            "speaker_notes"
+          ],
+          "autofit": [
+            {
+              "field": "bullets",
+              "size_pt": 24.0,
+              "base_pt": 32.0,
+              "overflow": true
+            }
+          ],
+          "warnings": [
+            "Bullet text still exceeds box at 24.0pt; shorten bullets or split the slide."
+          ]
+        },
+        {
+          "slide": 6,
+          "role": "conclusion",
+          "source_slide": null,
+          "fields": [
+            "claim",
+            "bullets",
+            "page_number",
+            "speaker_notes"
+          ],
+          "autofit": [],
+          "warnings": []
+        },
+        {
+          "slide": 7,
+          "role": "closing",
+          "source_slide": null,
+          "fields": [
+            "page_number",
+            "speaker_notes"
+          ],
+          "autofit": [],
+          "warnings": []
+        }
+      ],
+      "author_change_records": [],
+      "diff_summary": {
+        "slides_before": 0,
+        "slides_after": 7,
+        "unchanged": 0,
+        "modified": 0,
+        "added": 7,
+        "removed": 0,
+        "moved": 0
+      },
+      "changed_slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "diff_ref": "diff_baseline_to_v1.json",
+      "versions_available": [
+        "v1"
+      ],
+      "rollback_command": "python3 <skill>/scripts/slideskill.py rollback --version v1"
+    }
+  },
+  "versions": {
+    "path": "<selftest>\\out_build\\versions.json",
+    "current": "v1",
+    "items": [
+      {
+        "version": "v1",
+        "created_at": "2026-12-26T08:13:04+08:00",
+        "label": "initial",
+        "reason": "selftest build",
+        "pptx": "versions/v1_presentation.pptx",
+        "sha256": "b8179b5eec057a8ecab523d4faab78736cd0a67b72aa45c470f571f99aa5dce1",
+        "slide_count": 7,
+        "changed_slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "uncertainty": [
+    "Auto-plan is an extractive baseline: titles and bullets reuse source sentences. Refine wording and narrative before high-stakes delivery.",
+    "Figure captions come from the source caption; verify panel details visually before presenting.",
+    "Figures are extracted page/bitmap assets; visual inspection status is not_inspected unless the agent checked the previews."
+  ],
+  "limitations": [
+    "Numeric audit checks that every numeric token shown on a slide appears in the cited evidence text; it does not validate the scientific correctness of the interpretation.",
+    "Visual checks are automated (geometry, text fidelity, fonts, image presence); design quality and figure readability still require human or agent visual inspection of preview PNGs.",
+    "Figure assets are extracted from PDF pages/embedded images; redrawn charts are only allowed when structured data rows are supplied (none are invented)."
+  ],
+  "metrics": {
+    "slides": 7,
+    "roles": {
+      "agenda": 1,
+      "background": 1,
+      "closing": 1,
+      "conclusion": 1,
+      "cover": 1,
+      "method": 1,
+      "result": 1
+    },
+    "bullets": 10,
+    "evidence_refs": 17,
+    "unique_evidence": 15,
+    "figures_used": 1,
+    "tables_used": 0,
+    "numeric_checked": 12,
+    "numeric_matched": 12,
+    "numeric_match_rate": 1.0,
+    "claims_total": 26,
+    "claims_cited": 26,
+    "claims_cited_low_overlap": 0,
+    "claims_untouched_not_reverified": 0,
+    "notes_present": 7,
+    "compliance": {
+      "pass": 21,
+      "warn": 0,
+      "fail": 0,
+      "skipped": 1
+    }
+  },
+  "human_review": {
+    "unverified_slides": [],
+    "unmatched_numbers": [],
+    "low_overlap_claims": [],
+    "exempted_numbers": [],
+    "derived_numbers": [],
+    "low_ppi_figures": [],
+    "open_questions": [],
+    "preview_hint": "Open /app/output/preview/montage.png (or slide-XX.png) to visually confirm layout, figure readability and captions (only if an image tool is available)."
+  },
+  "_note": "Trimmed from the synthetic selftest build run (case SELFTEST-BUILD); content_map keeps 2 of 7 slides, checks keep id/status/detail, absolute paths are replaced by <selftest>/. Synthetic data, not a real paper."
+}
