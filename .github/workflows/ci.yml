@@ -1,0 +1,37 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install python-pptx pymupdf pillow pyyaml openpyxl python-docx
+      - name: Install LibreOffice (real PDF export)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice fonts-dejavu fonts-noto-cjk poppler-utils
+      - name: End-to-end self-test (103 assertions)
+        run: python weekly-skill/scripts/slideskill.py selftest --work /tmp/weekly-skill-selftest
+      - name: Package lint (text only, size, strict YAML frontmatter, SUBMISSION sections)
+        run: python weekly-skill/scripts/slideskill.py check-package
+      - name: Proxy case build (auto fallback) and finalize
+        run: |
+          python weekly-skill/scripts/slideskill.py inspect --input cases/build --work /tmp/w_build --output /tmp/o_build
+          python weekly-skill/scripts/slideskill.py all --auto --input cases/build --work /tmp/w_build --output /tmp/o_build
+          python - <<'PY'
+          import json
+          r = json.load(open('/tmp/o_build/result.json', encoding='utf-8'))
+          assert r['status'] in ('ok', 'partial'), r['status']
+          assert r['compliance_checks']['checks'], 'no compliance checks'
+          print('proxy build result:', r['status'], r['compliance_checks']['summary'])
+          PY
