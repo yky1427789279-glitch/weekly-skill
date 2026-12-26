@@ -57,7 +57,7 @@
 
 ## 二、好作品：技能包的内容与工程实现
 
-### 2.1 包结构（全部为 UTF-8 文本，约 0.8 MB，31 个文件）
+### 2.1 包结构（全部为 UTF-8 文本，约 0.8 MB，32 个文件）
 
 ```
 weekly-skill/
@@ -150,7 +150,7 @@ weekly-skill/
 
 - 包内仅 UTF-8 文本文件（.md/.py/.json），无 pptx/pdf/docx/png/zip；无符号链接；无凭据。
 - 未内置任何针对评测用例的答案或硬编码内容；`examples/` 是合成自测产物并已标注。
-- **`GITHUB_URL.txt` 尚未包含**（等待提供可公开访问的仓库地址后补写并重新打包）。
+- **`GITHUB_URL.txt` 已包含**：公开仓库 `https://github.com/yky1427789279-glitch/weekly-skill`（账号 `yky1427789279-glitch`，公开仓库，`repo/` 内容通过 GitHub REST API 上传，未使用 git 二进制，也未写入任何令牌）。
 - 运行轨迹 `trace/trace.jsonl`（conversation-record JSONL，由真实执行步骤整理）通过
   `playground trace validate`（`valid: true`），作为 `--trace` 参数单独提交，**不放进
   `outputs/`**：平台预检把 `outputs/` 当作 Skill 资源目录，`.jsonl` 会被判为
@@ -218,7 +218,7 @@ python3 <skill>/scripts/slideskill.py audit --pptx /app/output/presentation.pptx
    引用最优；豁免与派生数字需带 `reason`/`formula`/`evidence` 并列入
    `human_review.exempted_numbers`；`claim_source_map` 的 `cited` 只表示「已挂证据 id 且给出支撑
    句」，`cited_low_overlap` 标出词面重叠 <25% 的 bullet，语义蕴含仍需人工判断。
-6. **`GITHUB_URL.txt` 未提供**：需要用户给出可公开访问的仓库地址后补写并重新打包（+5 分）。
+6. **`GITHUB_URL.txt` 已提供**：公开仓库 `https://github.com/yky1427789279-glitch/weekly-skill`；仓库含 `weekly-skill/`（2.0.1 包）、`cases/`（三个公开代理案例）、`RESULTS.md`、README、LICENSE 与 `.github/workflows/ci.yml`（GitHub Actions：安装依赖 + LibreOffice，运行 selftest 103 断言、`check-package`、代理 build case）。
 
 ### 3.4 版本演进与评测记录（简）
 
@@ -253,4 +253,4 @@ python3 <skill>/scripts/slideskill.py audit --pptx /app/output/presentation.pptx
   - base 条件 3/3 只交付 PPTX（build 另附 notes，adapt 另附报告/contact sheet），无 PDF、无 `result.json`，且耗时 10–15 分钟（build 144 步超时后恢复；base edit 560 事件；base adapt 581 事件）；
   - A/B 发现：代理 fixture 的 `figure_source.png` 印 72/81/86/91 与 CSV 72.0/84.1/91.4/94.0 冲突，base build 发现并按 CSV 重绘，skill 未审图内数字；已在 `SKILL.md` 加入"图内标签与证据冲突时重绘/弃用并记录"规则，并在 `repo/RESULTS.md` 如实披露为局限。
   - 修复 edit 模式 `content_map`/`slides[]` 的 `bullets` 为空（从成稿 deck 的 BODY 段落回填），selftest 仍 103/103；`core.version` → 2.0.1。
-- GitHub 公开链接（+5 分）：尚未提供 `GITHUB_URL.txt`；待仓库地址确定后补写并重新打包。
+- GitHub 公开链接（+5 分）：已写入 `GITHUB_URL.txt` → `https://github.com/yky1427789279-glitch/weekly-skill`（公开仓库，56 个文件全部上传：`weekly-skill/` 2.0.1、`cases/` 三个公开代理案例、`RESULTS.md`、`README.md`、`LICENSE`、`.github/workflows/ci.yml`）。
