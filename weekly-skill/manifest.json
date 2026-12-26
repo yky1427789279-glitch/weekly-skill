@@ -1,0 +1,282 @@
+{
+  "schema": "skill-manifest/v1",
+  "name": "weekly-skill",
+  "version": "2.0.1",
+  "generated_at": "2026-12-26T08:13:51+08:00",
+  "title": "Academic slides: evidence-bound generation and editing",
+  "entry": "scripts/slideskill.py",
+  "skill_md": "SKILL.md",
+  "submission_md": "SUBMISSION.md",
+  "runtime": {
+    "python": ">=3.10",
+    "python_packages": [
+      "python-pptx",
+      "pymupdf",
+      "pillow",
+      "python-docx",
+      "openpyxl"
+    ],
+    "external_tools": [
+      "soffice (LibreOffice)",
+      "pdftotext/pdftoppm/pdffonts (optional fallback)"
+    ],
+    "defaults": {
+      "input": "/input",
+      "work": "/app/work",
+      "output": "/app/output"
+    }
+  },
+  "commands": [
+    "doctor",
+    "inspect",
+    "prepare",
+    "outline",
+    "find-evidence",
+    "evidence",
+    "plan-template",
+    "validate-plan",
+    "auto-plan",
+    "build",
+    "export",
+    "finalize",
+    "all",
+    "diff",
+    "rollback",
+    "audit",
+    "status",
+    "selftest",
+    "check-package"
+  ],
+  "verification": {
+    "selftest": "100/100 assertions with LibreOffice available (synthetic build + edit + CJK no-template + intake/two-column + strict YAML + local baseline A/B + correctness regressions + adapt-on-target-template)",
+    "selftest_command": "python3 scripts/slideskill.py selftest",
+    "package_check_command": "python3 scripts/slideskill.py check-package",
+    "trace": {
+      "path": "trace/trace.jsonl (passed to the platform via --trace; kept outside the skill package because the platform rejects .jsonl resources)",
+      "format": "conversation-record JSONL",
+      "records": 69,
+      "validated_by": "playground trace validate -> valid: true"
+    }
+  },
+  "totals": {
+    "files": 30,
+    "bytes": 794728
+  },
+  "limits": {
+    "files": 50,
+    "per_file_bytes": 512000,
+    "total_bytes": 2097152
+  },
+  "files": [
+    {
+      "rel_path": "CHANGELOG.md",
+      "kind": "doc",
+      "bytes": 20435,
+      "lines": 300,
+      "sha256": "01213ff6e8a6e0faa5ecfbec1ce15eae113373b166a8c96673943ef359d168fe"
+    },
+    {
+      "rel_path": "examples/build-plan.example.json",
+      "kind": "example",
+      "bytes": 12561,
+      "lines": 428,
+      "sha256": "4e865f7751a10efa391e5899d7b917284806c27bb8ea1b614d5c419406277854"
+    },
+    {
+      "rel_path": "examples/edit-plan.example.json",
+      "kind": "example",
+      "bytes": 6621,
+      "lines": 269,
+      "sha256": "6f4c5124299c1377b493c8bead13a07ac4b1d7de1e7a67852a4501696ba1388b"
+    },
+    {
+      "rel_path": "examples/result.example.json",
+      "kind": "example",
+      "bytes": 27720,
+      "lines": 835,
+      "sha256": "7242c38ca9d08520d7ff390fc58369f043062f774e2e77a64357cd747c155f32"
+    },
+    {
+      "rel_path": "LICENSES.md",
+      "kind": "doc",
+      "bytes": 2935,
+      "lines": 61,
+      "sha256": "29014dc80a5ee7255959f7332a1ca3a1d388f60e614926777fe73b495af76cef"
+    },
+    {
+      "rel_path": "README.md",
+      "kind": "doc",
+      "bytes": 7285,
+      "lines": 113,
+      "sha256": "8690f0e761d5b04f5199de6ce0d14ea0443de0c0cc3024b683d8820b015ac9fe"
+    },
+    {
+      "rel_path": "references/design-rules.md",
+      "kind": "reference",
+      "bytes": 8243,
+      "lines": 125,
+      "sha256": "38909bcdd57c8649bb77c07c7829b29c16e7eb7521ae72334a87951aedfb771c"
+    },
+    {
+      "rel_path": "references/evaluation.md",
+      "kind": "reference",
+      "bytes": 9484,
+      "lines": 86,
+      "sha256": "b5ef9bc690a1d78a0fc8c158fdfe8e1289e62dd4d3a0cf1fcb7bdcffdecb4389"
+    },
+    {
+      "rel_path": "references/evidence-and-numeric-audit.md",
+      "kind": "reference",
+      "bytes": 6715,
+      "lines": 105,
+      "sha256": "1c846024260bddbd03b45e2356cd76fabc09aeb15d072f665ea432eb67bf86ad"
+    },
+    {
+      "rel_path": "references/failure-playbook.md",
+      "kind": "reference",
+      "bytes": 10591,
+      "lines": 85,
+      "sha256": "88434535b775957249e99236c2ad9fab3a9f32b3fc43ff215249da8b43e32348"
+    },
+    {
+      "rel_path": "references/innovation-and-boundaries.md",
+      "kind": "reference",
+      "bytes": 4762,
+      "lines": 46,
+      "sha256": "24c51273fccf9b00d9f9900d1a93bb40b86882f1a7431a9eacc664eca00b14e9"
+    },
+    {
+      "rel_path": "references/qa-and-compliance.md",
+      "kind": "reference",
+      "bytes": 9339,
+      "lines": 100,
+      "sha256": "3b4c148b896f7caf5e5de996b9d0cd5eea29d82edf03d1572876dd65de6c94fd"
+    },
+    {
+      "rel_path": "references/runtime-contract.md",
+      "kind": "reference",
+      "bytes": 11990,
+      "lines": 141,
+      "sha256": "1320bfdbe36e1a829e53faddf149af37bee83f5953738743bc3840c5893fcca6"
+    },
+    {
+      "rel_path": "references/slide-plan-schema.md",
+      "kind": "reference",
+      "bytes": 13910,
+      "lines": 183,
+      "sha256": "622a6e48fa7bd7552f384a0dd8e2b8b7ab74f53799a709809c31c9453db3acef"
+    },
+    {
+      "rel_path": "references/workflow.md",
+      "kind": "reference",
+      "bytes": 8626,
+      "lines": 104,
+      "sha256": "e739d5049dec30d4d0d202b33ac5ba34f2b3a65fdfe7810d7f76e5a1ca579fa5"
+    },
+    {
+      "rel_path": "scripts/local_baseline.py",
+      "kind": "script",
+      "bytes": 3768,
+      "lines": 81,
+      "sha256": "d5f3d1b0b4dc6d4d752283a6350c20c96d5d43ce8d4b492d7548881f4e929db2"
+    },
+    {
+      "rel_path": "scripts/slideskill.py",
+      "kind": "script",
+      "bytes": 55827,
+      "lines": 1094,
+      "sha256": "5377debd5f1af48ad1bce8adc61b83cf6b0b554842d10aa7d899c85beeeedf16"
+    },
+    {
+      "rel_path": "scripts/sslib/__init__.py",
+      "kind": "script",
+      "bytes": 828,
+      "lines": 16,
+      "sha256": "e4e22dff5571f72918d896089b74035ac4e207f71630761ebef8c238c9566977"
+    },
+    {
+      "rel_path": "scripts/sslib/core.py",
+      "kind": "script",
+      "bytes": 20409,
+      "lines": 616,
+      "sha256": "b192186c7bac294b15203837f522a1e85601bc6dac1d2d283361ca320e17738f"
+    },
+    {
+      "rel_path": "scripts/sslib/deck.py",
+      "kind": "script",
+      "bytes": 84346,
+      "lines": 1847,
+      "sha256": "9cf680aa29e51eee0ee40335ae72034ce30aed3435f36115ccdca5c2b477ac61"
+    },
+    {
+      "rel_path": "scripts/sslib/evidence.py",
+      "kind": "script",
+      "bytes": 48699,
+      "lines": 1220,
+      "sha256": "7ce2eef9ee5181aea21f11d2b261a2576f21700efa573741cc56c4db5fe7fd94"
+    },
+    {
+      "rel_path": "scripts/sslib/finalize.py",
+      "kind": "script",
+      "bytes": 84196,
+      "lines": 1629,
+      "sha256": "e2c9e4a0ce2242b3b45812d21a01090e86aa265ea2c0adbdd41fa5a70daecd39"
+    },
+    {
+      "rel_path": "scripts/sslib/intake.py",
+      "kind": "script",
+      "bytes": 63180,
+      "lines": 1415,
+      "sha256": "3efb6a3a6dc52d24f793f879bbd062a41779dc8f7c5822da04edd72671a9d7fd"
+    },
+    {
+      "rel_path": "scripts/sslib/plan.py",
+      "kind": "script",
+      "bytes": 95348,
+      "lines": 1795,
+      "sha256": "fac827668b60fbc267f634f10d8e0af8f464c004ad729365df6a67977005bbeb"
+    },
+    {
+      "rel_path": "scripts/sslib/render.py",
+      "kind": "script",
+      "bytes": 17264,
+      "lines": 422,
+      "sha256": "0fc3cf14a0e1c8c11714c563b8825174408c841d8379b9268ab870f41a9123f9"
+    },
+    {
+      "rel_path": "scripts/sslib/selftest.py",
+      "kind": "script",
+      "bytes": 57539,
+      "lines": 847,
+      "sha256": "b43a2ff59e0960da0ac5cd07d60115b75dffbd747a03ea2940192c8751673505"
+    },
+    {
+      "rel_path": "scripts/sslib/static_qa.py",
+      "kind": "script",
+      "bytes": 41599,
+      "lines": 1166,
+      "sha256": "6d38329f3f6088fb6666d97d336fd64db082d179c855697f58ec937cb960104e"
+    },
+    {
+      "rel_path": "scripts/sslib/versioning.py",
+      "kind": "script",
+      "bytes": 17458,
+      "lines": 423,
+      "sha256": "211d791683d539f2c43c6d923dcd617317ad3dea7c6192bbd6ae75c1f41ef11e"
+    },
+    {
+      "rel_path": "SKILL.md",
+      "kind": "skill_entry",
+      "bytes": 17243,
+      "lines": 249,
+      "sha256": "23d9f48d97c034cef781f11b221a704985b9c65bfae0e10c546c255e7a18059c"
+    },
+    {
+      "rel_path": "SUBMISSION.md",
+      "kind": "doc",
+      "bytes": 25807,
+      "lines": 256,
+      "sha256": "d2fc93e7c53d815c96f30b84d07ddf7b23c0d39f6e8014762c63bf327925e07c"
+    }
+  ]
+}
