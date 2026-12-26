@@ -1,0 +1,428 @@
+{
+  "schema": "slide-plan/v1",
+  "case_id": "SELFTEST-BUILD",
+  "mode": "build",
+  "language": "en",
+  "audience": "group meeting",
+  "title": "Synthetic Benchmark of Method M",
+  "subtitle": "",
+  "deck_meta": {
+    "authors": "Selftest",
+    "affiliation": "",
+    "venue": "",
+    "date": "",
+    "footer": "",
+    "short_title": "Synthetic Benchmark of Method…"
+  },
+  "footer": {
+    "enabled": true,
+    "text": "",
+    "page_numbers": true,
+    "format": "{n}",
+    "show_total": false
+  },
+  "requested_slide_count": 7,
+  "slide_count_policy": "exact",
+  "template": "<selftest>\\in_build\\target-template.pptx",
+  "slides": [
+    {
+      "role": "cover",
+      "layout": "auto",
+      "title": "Synthetic Benchmark of Method M",
+      "claim": "",
+      "bullets": [],
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "Hello everyone. Today I present \"Synthetic Benchmark of Method M\": background and research question, method, key results, then conclusions and limitations.",
+      "evidence": [
+        "E-META-01"
+      ],
+      "source_anchor": "title/metadata",
+      "show_claim": null,
+      "subtitle": "Academic report",
+      "meta_lines": [
+        "Selftest"
+      ],
+      "_role_hint": "cover",
+      "index": 1,
+      "_provided": [
+        "_role_hint",
+        "bullets",
+        "callout",
+        "claim",
+        "evidence",
+        "figure",
+        "layout",
+        "meta_lines",
+        "role",
+        "show_claim",
+        "source_anchor",
+        "speaker_notes",
+        "subtitle",
+        "table",
+        "title"
+      ],
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "role": "agenda",
+      "layout": "auto",
+      "title": "Overview",
+      "claim": "Structured as background, gap, method, results, conclusion",
+      "bullets": [
+        {
+          "text": "Introduction",
+          "level": 0,
+          "evidence": [
+            "E-S1-P2-01"
+          ]
+        },
+        {
+          "text": "Method",
+          "level": 0,
+          "evidence": [
+            "E-S1-P3-01"
+          ]
+        },
+        {
+          "text": "Results",
+          "level": 0,
+          "evidence": [
+            "E-S1-P4-01"
+          ]
+        },
+        {
+          "text": "Robustness and cost",
+          "level": 0,
+          "evidence": [
+            "E-S1-P5-01"
+          ]
+        }
+      ],
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "The takeaway of this slide: Structured as background, gap, method, results, conclusion. Supporting point: Introduction. Evidence: p.2, 1. Introduction, p.3, 2. Method. Next: Prior work reports 68.5% accuracy on the.",
+      "evidence": [
+        "E-S1-P2-01",
+        "E-S1-P3-01",
+        "E-S1-P4-01",
+        "E-S1-P5-01"
+      ],
+      "source_anchor": "",
+      "show_claim": null,
+      "index": 2,
+      "_provided": [
+        "bullets",
+        "callout",
+        "claim",
+        "evidence",
+        "figure",
+        "layout",
+        "role",
+        "show_claim",
+        "source_anchor",
+        "speaker_notes",
+        "table",
+        "title"
+      ],
+      "subtitle": null,
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "role": "background",
+      "layout": "auto",
+      "title": "Prior work reports 68.5% accuracy on the same benchmark split.",
+      "claim": "Automated slide analysis is limited by evidence traceability.",
+      "bullets": [
+        {
+          "text": "Our contributions are: (i) a controlled benchmark with 4 methods;",
+          "level": 0,
+          "evidence": [
+            "E-S1-P2-03"
+          ]
+        },
+        {
+          "text": "(ii) an ablation study;",
+          "level": 0,
+          "evidence": [
+            "E-S1-P2-03"
+          ]
+        }
+      ],
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "The takeaway of this slide: Automated slide analysis is limited by evidence traceability. Supporting point: Our contributions are: (i) a controlled benchmark with 4 methods. Evidence: p.2, 1. Introduction, p.2, 1. Introduction. Next: Method M combines a retrieval stage with.",
+      "evidence": [
+        "E-S1-P2-02",
+        "E-S1-P2-02",
+        "E-S1-P2-03",
+        "E-S1-P2-03"
+      ],
+      "source_anchor": "",
+      "show_claim": null,
+      "index": 3,
+      "_provided": [
+        "bullets",
+        "callout",
+        "claim",
+        "evidence",
+        "figure",
+        "layout",
+        "role",
+        "show_claim",
+        "source_anchor",
+        "speaker_notes",
+        "table",
+        "title"
+      ],
+      "subtitle": null,
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "role": "method",
+      "layout": "auto",
+      "title": "Method M combines a retrieval stage with a verification stage.",
+      "claim": "The retrieval stage uses 3 candidate windows and a window size of 512 tokens.",
+      "bullets": [
+        {
+          "text": "The verification stage rejects 12.5% of candidates and keeps the remaining evidence for generation.",
+          "level": 0,
+          "evidence": [
+            "E-S1-P3-03"
+          ]
+        }
+      ],
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "The takeaway of this slide: The retrieval stage uses 3 candidate windows and a window size of 512 tokens. Supporting point: The verification stage rejects 12.5% of candidates and keeps the remaining evidence for g…. Evidence: p.3, 2. Method, p.3, 2. Method. Next: Accuracy of the four methods on the synth.",
+      "evidence": [
+        "E-S1-P3-02",
+        "E-S1-P3-02",
+        "E-S1-P3-03"
+      ],
+      "source_anchor": "",
+      "show_claim": null,
+      "index": 4,
+      "_provided": [
+        "bullets",
+        "callout",
+        "claim",
+        "evidence",
+        "figure",
+        "layout",
+        "role",
+        "show_claim",
+        "source_anchor",
+        "speaker_notes",
+        "table",
+        "title"
+      ],
+      "subtitle": null,
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "role": "result",
+      "layout": "auto",
+      "title": "Accuracy of the four methods on the synthetic benchmark.",
+      "claim": "Method M achieves 91.4% accuracy, an improvement of 19.4 percentage points over the baseline (72.0%).",
+      "bullets": [
+        {
+          "text": "Ablation: removing the verification stage lowers accuracy to 84.1%.",
+          "level": 0,
+          "evidence": [
+            "E-S1-P4-04"
+          ]
+        },
+        {
+          "text": "Runtime is 2.6 s per sample, 1.8x faster than the baseline.",
+          "level": 0,
+          "evidence": [
+            "E-S1-P5-02"
+          ]
+        }
+      ],
+      "callout": null,
+      "figure": {
+        "id": "FIG-S1-1",
+        "caption": "Fig. 1. Accuracy of the four methods on the synthetic benchmark.",
+        "placement": "right",
+        "source_note": "p.5",
+        "evidence": [
+          "E-S1-P5-03"
+        ]
+      },
+      "table": null,
+      "speaker_notes": "The takeaway of this slide: Method M achieves 91.4% accuracy, an improvement of 19.4 percentage points over the baseline (72.0%). Supporting point: Ablation: removing the verification stage lowers accuracy to 84.1%. Evidence: p.5, 3.1 Robustness and cost, p.4, 3. Results. Next: Method M improves accuracy by 19.4 percen.",
+      "evidence": [
+        "E-S1-P5-03",
+        "E-S1-P4-03",
+        "E-S1-P4-04",
+        "E-S1-P5-02"
+      ],
+      "source_anchor": "",
+      "show_claim": null,
+      "index": 5,
+      "_provided": [
+        "bullets",
+        "callout",
+        "claim",
+        "evidence",
+        "figure",
+        "layout",
+        "role",
+        "show_claim",
+        "source_anchor",
+        "speaker_notes",
+        "table",
+        "title"
+      ],
+      "subtitle": null,
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "role": "conclusion",
+      "layout": "auto",
+      "title": "Method M improves accuracy by 19.4 percentage…",
+      "claim": "Limitations: the benchmark is synthetic and covers a single task family;",
+      "bullets": [
+        {
+          "text": "external validity remains to be tested.",
+          "level": 0,
+          "evidence": [
+            "E-S1-P6-03"
+          ]
+        }
+      ],
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "The takeaway of this slide: Limitations: the benchmark is synthetic and covers a single task family. Supporting point: external validity remains to be tested. Evidence: p.6, 4. Conclusion, p.6, 4. Conclusion. Next: Thank you · Discussion.",
+      "evidence": [
+        "E-S1-P6-02",
+        "E-S1-P6-03",
+        "E-S1-P6-03"
+      ],
+      "source_anchor": "",
+      "show_claim": null,
+      "index": 6,
+      "_provided": [
+        "bullets",
+        "callout",
+        "claim",
+        "evidence",
+        "figure",
+        "layout",
+        "role",
+        "show_claim",
+        "source_anchor",
+        "speaker_notes",
+        "table",
+        "title"
+      ],
+      "subtitle": null,
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    },
+    {
+      "role": "closing",
+      "layout": "auto",
+      "title": "Thank you · Discussion",
+      "claim": "",
+      "bullets": [],
+      "callout": null,
+      "figure": null,
+      "table": null,
+      "speaker_notes": "That concludes the talk: Limitations: the benchmark is synthetic and covers a single task family. Questions on the method, data and scope are welcome.",
+      "evidence": [
+        "E-S1-P6-02",
+        "E-S1-P6-03"
+      ],
+      "source_anchor": "",
+      "show_claim": null,
+      "index": 7,
+      "_provided": [
+        "bullets",
+        "callout",
+        "claim",
+        "evidence",
+        "figure",
+        "layout",
+        "role",
+        "show_claim",
+        "source_anchor",
+        "speaker_notes",
+        "table",
+        "title"
+      ],
+      "subtitle": null,
+      "number_exemptions": [],
+      "derived_numbers": [],
+      "time_sec": null,
+      "uncertainty": []
+    }
+  ],
+  "change_requests": [
+    {
+      "instruction_id": 1,
+      "instruction": "Cover with title and venue line",
+      "slides": [
+        1
+      ],
+      "status": "applied",
+      "how": "auto-plan routed this instruction to slide(s) 1",
+      "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+    },
+    {
+      "instruction_id": 2,
+      "instruction": "Method overview with the two stages",
+      "slides": [
+        4
+      ],
+      "status": "applied",
+      "how": "auto-plan routed this instruction to slide(s) 4",
+      "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+    },
+    {
+      "instruction_id": 3,
+      "instruction": "Results slide shows the main accuracy numbers",
+      "slides": [
+        5
+      ],
+      "status": "applied",
+      "how": "auto-plan routed this instruction to slide(s) 5",
+      "note": "keyword/role routing by the extractive baseline; check that the slide content actually satisfies the instruction"
+    }
+  ],
+  "change_records": [],
+  "uncertainty": [
+    "Auto-plan is an extractive baseline: titles and bullets reuse source sentences. Refine wording and narrative before high-stakes delivery.",
+    "Figure captions come from the source caption; verify panel details visually before presenting."
+  ],
+  "number_exemptions": [],
+  "derived_numbers": [],
+  "locked_slides": [],
+  "drop_unreferenced": false,
+  "preserve_unmentioned": true,
+  "_note": "Synthetic selftest plan (case SELFTEST-BUILD, generated by `slideskill.py auto-plan`; paths replaced by <selftest>/)."
+}
